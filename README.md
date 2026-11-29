@@ -33,7 +33,13 @@
     </td>
   </tr>
 </table>
-
+<a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
+  <picture>
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=chandan1234-hub&color=ef4444&theme=dark&mode=mono&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: dark)" />
+    <source srcset="https://gitcolors.vercel.app/api/svg?username=chandan1234-hub&color=ef4444&theme=light&mode=mono&preset=githubred&animate=true&emptyColor=filled" media="(prefers-color-scheme: light)" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=chandan1234-hub&color=ef4444&theme=light&mode=mono&preset=githubred&animate=true&emptyColor=filled" width="846" height="132" style="height:auto" />
+  </picture>
+</a>
 
 ---
 
