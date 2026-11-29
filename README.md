@@ -34,7 +34,7 @@
   </tr>
 </table>
 
-## <img width="100" height="100" alt="image" src="https://github.com/user-attachments/assets/a5b07b01-c142-4eb2-9516-f167d589731e" /> GitHub Contributions 
+## <img width="10" height="10" alt="image" src="https://github.com/user-attachments/assets/a5b07b01-c142-4eb2-9516-f167d589731e" /> GitHub Contributions 
 
 <a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
   <picture>
