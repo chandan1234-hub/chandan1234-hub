@@ -31,7 +31,7 @@ I'm a **Full Stack Developer with AI knowledge** based in Bhilai, India. I build
 <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,tailwind,bootstrap" alt="frontend" />
 
 **Backend & Database**<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,fastify,mongodb,postgres,prisma" alt="backend" />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,postgres,prisma" alt="backend" />
 
 **Tools & DevOps**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman" alt="tools" />
